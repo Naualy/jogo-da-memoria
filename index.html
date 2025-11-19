@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Memória</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Jogo da Memória</h1>
+
+    <div class="top-bar">
+        <div class="info-box">
+            <p>Tentativas: <span id="moves">0</span></p>
+            <p>Tempo: <span id="timer">00:00</span></p>
+            <p>Pontos: <span id="score">0</span></p>
+        </div>
+
+        <div class="controls">
+            <select id="themeSelect">
+                <option value="emoji">Tema: Emojis</option>
+                <option value="animais">Tema: Animais</option>
+                <option value="herois">Tema: Heróis</option>
+                <option value="bandeiras">Tema: Bandeiras</option>
+            </select>
+
+            <button id="restart">Reiniciar</button>
+        </div>
+    </div>
+
+    <div class="game-container" id="gameContainer"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

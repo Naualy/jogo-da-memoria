@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #181818;
+    color: white;
+    padding-bottom: 50px;
+}
+
+h1 {
+    margin: 20px 0;
+    font-size: 40px;
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.info-box p {
+    margin: 5px 0;
+    font-size: 18px;
+}
+
+.controls {
+    display: flex;
+    gap: 10px;
+}
+
+#themeSelect, #restart {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+#restart {
+    background: #ffcc00;
+}
+
+#restart:hover {
+    background: #ffdb4d;
+}
+
+.game-container {
+    width: 90%;
+    max-width: 600px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.card {
+    width: 100%;
+    aspect-ratio: 1/1;
+    background: #333;
+    border-radius: 15px;
+    font-size: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transform-style: preserve-3d;
+    transition: transform 0.5s;
+    position: relative;
+}
+
+/* Efeito 3D */
+.card.revealed {
+    transform: rotateY(180deg);
+}
+
+.card-inner {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+}
+
+.card-front {
+    background: #444;
+}
+
+.card-back {
+    transform: rotateY(180deg);
+    background: white;
+    color: black;
+    border-radius: 15px;
+}
+
+.card.matched .card-back {
+    background: #32cd32;
+    color: white;
+}
+
+@media (max-width: 500px) {
+    .game-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
